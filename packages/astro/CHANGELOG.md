@@ -1,5 +1,15 @@
 # astro
 
+## 7.5.2
+
+### Patch Changes
+
+- [#19014](https://github.com/withastro/astro/pull/19014) [`131575e`](https://github.com/withastro/astro/commit/131575e703d4a4b911e569453babbde7529533a9) Thanks [@astro-factory](https://github.com/apps/astro-factory)! - Fixes prefetching throwing a `TypeError` in browsers that expose `navigator.connection` as `null`, such as Samsung Internet
+
+- [#19040](https://github.com/withastro/astro/pull/19040) [`652724f`](https://github.com/withastro/astro/commit/652724f8c640b73473f771abc7b821dc16e7f2e9) Thanks [@astro-factory](https://github.com/apps/astro-factory)! - Fixes a slowdown at the end of static builds with many redirects and generated pages, where Astro spent time proportional to pages × routes before finishing the build
+
+- [#19071](https://github.com/withastro/astro/pull/19071) [`dc810b3`](https://github.com/withastro/astro/commit/dc810b30833e801b45aae0229fe108df21b3c501) Thanks [@astro-factory-author](https://github.com/apps/astro-factory-author)! - Fixes `memoryCache()` starting a separate background revalidation for every request to a stale entry. Only one revalidation per entry now runs at a time during the `swr` window.
+
 ## 7.5.1
 
 ### Patch Changes
